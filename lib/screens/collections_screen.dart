@@ -16,44 +16,79 @@ class _CollectionsScreenState extends State<CollectionsScreen> {
     CollectionModel(
       id: 1,
       title: 'Collection 1',
-      productImages: [],
+      productImages: [
+        'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=300&h=300&fit=crop',
+        'https://images.unsplash.com/photo-1516826957135-700dedea698c?w=300&h=300&fit=crop',
+        'https://images.unsplash.com/photo-1520975916090-3105956dac38?w=300&h=300&fit=crop',
+        'https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=300&h=300&fit=crop',
+        'https://images.unsplash.com/photo-1492447166138-50c3889fccb1?w=300&h=300&fit=crop',
+      ],
     ),
     CollectionModel(
       id: 2,
       title: 'Collection 2',
       productImages: [
-  'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab',
-  'https://images.unsplash.com/photo-1516826957135-700dedea698c',
-  'https://images.unsplash.com/photo-1520975916090-3105956dac38',
-  'https://images.unsplash.com/photo-1503342217505-b0a15ec3261c',
-  'https://images.unsplash.com/photo-1492447166138-50c3889fccb1',
-]
-,
+        'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=300&h=300&fit=crop',
+        'https://images.unsplash.com/photo-1516826957135-700dedea698c?w=300&h=300&fit=crop',
+        'https://images.unsplash.com/photo-1520975916090-3105956dac38?w=300&h=300&fit=crop',
+        'https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=300&h=300&fit=crop',
+        'https://images.unsplash.com/photo-1492447166138-50c3889fccb1?w=300&h=300&fit=crop',
+      ],
     ),
     CollectionModel(
       id: 3,
       title: 'Collection 3',
-      productImages: [],
+      productImages: [
+        'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=300&h=300&fit=crop',
+        'https://images.unsplash.com/photo-1516826957135-700dedea698c?w=300&h=300&fit=crop',
+        'https://images.unsplash.com/photo-1520975916090-3105956dac38?w=300&h=300&fit=crop',
+        'https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=300&h=300&fit=crop',
+        'https://images.unsplash.com/photo-1492447166138-50c3889fccb1?w=300&h=300&fit=crop',
+      ],
     ),
     CollectionModel(
       id: 4,
       title: 'Collection 4',
-      productImages: [],
+      productImages: [
+        'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=300&h=300&fit=crop',
+        'https://images.unsplash.com/photo-1516826957135-700dedea698c?w=300&h=300&fit=crop',
+        'https://images.unsplash.com/photo-1520975916090-3105956dac38?w=300&h=300&fit=crop',
+        'https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=300&h=300&fit=crop',
+        'https://images.unsplash.com/photo-1492447166138-50c3889fccb1?w=300&h=300&fit=crop',
+      ],
     ),
     CollectionModel(
       id: 5,
       title: 'Collection 5',
-      productImages: [],
+      productImages: [
+        'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=300&h=300&fit=crop',
+        'https://images.unsplash.com/photo-1516826957135-700dedea698c?w=300&h=300&fit=crop',
+        'https://images.unsplash.com/photo-1520975916090-3105956dac38?w=300&h=300&fit=crop',
+        'https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=300&h=300&fit=crop',
+        'https://images.unsplash.com/photo-1492447166138-50c3889fccb1?w=300&h=300&fit=crop',
+      ],
     ),
     CollectionModel(
       id: 6,
       title: 'Collection 6',
-      productImages: [],
+      productImages: [
+        'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=300&h=300&fit=crop',
+        'https://images.unsplash.com/photo-1516826957135-700dedea698c?w=300&h=300&fit=crop',
+        'https://images.unsplash.com/photo-1520975916090-3105956dac38?w=300&h=300&fit=crop',
+        'https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=300&h=300&fit=crop',
+        'https://images.unsplash.com/photo-1492447166138-50c3889fccb1?w=300&h=300&fit=crop',
+      ],
     ),
     CollectionModel(
       id: 7,
       title: 'Collection 7',
-      productImages: [],
+      productImages: [
+        'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=300&h=300&fit=crop',
+        'https://images.unsplash.com/photo-1516826957135-700dedea698c?w=300&h=300&fit=crop',
+        'https://images.unsplash.com/photo-1520975916090-3105956dac38?w=300&h=300&fit=crop',
+        'https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=300&h=300&fit=crop',
+        'https://images.unsplash.com/photo-1492447166138-50c3889fccb1?w=300&h=300&fit=crop',
+      ],
     ),
   ];
 
