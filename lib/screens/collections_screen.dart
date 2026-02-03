@@ -16,57 +16,44 @@ class _CollectionsScreenState extends State<CollectionsScreen> {
     CollectionModel(
       id: 1,
       title: 'Collection 1',
-      productImages: [
-        'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=500&fit=crop',
-        'https://images.unsplash.com/photo-1552374196-c4e7367bbed9?w=400&h=500&fit=crop',
-        'https://images.unsplash.com/photo-1505298346881-b72b27e84530?w=400&h=500&fit=crop',
-        'https://images.unsplash.com/photo-1598331668826-f7b4b8c5b992?w=400&h=500&fit=crop',
-        'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=500&fit=crop',
-        'https://images.unsplash.com/photo-1527026347158-b4c0b6a39b6f?w=400&h=500&fit=crop',
-      ],
+      productImages: [],
     ),
     CollectionModel(
       id: 2,
       title: 'Collection 2',
       productImages: [
-        'https://images.unsplash.com/photo-1552374196-c4e7367bbed9?w=400&h=500&fit=crop',
-        'https://images.unsplash.com/photo-1505298346881-b72b27e84530?w=400&h=500&fit=crop',
-        'https://images.unsplash.com/photo-1598331668826-f7b4b8c5b992?w=400&h=500&fit=crop',
-        'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=500&fit=crop',
+        'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=300&h=300&fit=crop',
+        'https://images.unsplash.com/photo-1552374196-c4e7367bbed9?w=300&h=300&fit=crop',
+        'https://images.unsplash.com/photo-1505298346881-b72b27e84530?w=300&h=300&fit=crop',
+        'https://images.unsplash.com/photo-1598331668826-f7b4b8c5b992?w=300&h=300&fit=crop',
+        'https://images.unsplash.com/photo-1527026347158-b4c0b6a39b6f?w=300&h=300&fit=crop',
+        'https://images.unsplash.com/photo-1490195798008-24cc287684e3?w=300&h=300&fit=crop',
       ],
     ),
     CollectionModel(
       id: 3,
       title: 'Collection 3',
-      productImages: [
-        'https://images.unsplash.com/photo-1505298346881-b72b27e84530?w=400&h=500&fit=crop',
-        'https://images.unsplash.com/photo-1598331668826-f7b4b8c5b992?w=400&h=500&fit=crop',
-        'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=500&fit=crop',
-        'https://images.unsplash.com/photo-1552374196-c4e7367bbed9?w=400&h=500&fit=crop',
-        'https://images.unsplash.com/photo-1527026347158-b4c0b6a39b6f?w=400&h=500&fit=crop',
-        'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=500&fit=crop',
-      ],
+      productImages: [],
     ),
     CollectionModel(
       id: 4,
       title: 'Collection 4',
-      productImages: [
-        'https://images.unsplash.com/photo-1598331668826-f7b4b8c5b992?w=400&h=500&fit=crop',
-        'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=500&fit=crop',
-        'https://images.unsplash.com/photo-1552374196-c4e7367bbed9?w=400&h=500&fit=crop',
-        'https://images.unsplash.com/photo-1505298346881-b72b27e84530?w=400&h=500&fit=crop',
-      ],
+      productImages: [],
     ),
     CollectionModel(
       id: 5,
       title: 'Collection 5',
-      productImages: [
-        'https://images.unsplash.com/photo-1527026347158-b4c0b6a39b6f?w=400&h=500&fit=crop',
-        'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=500&fit=crop',
-        'https://images.unsplash.com/photo-1598331668826-f7b4b8c5b992?w=400&h=500&fit=crop',
-        'https://images.unsplash.com/photo-1552374196-c4e7367bbed9?w=400&h=500&fit=crop',
-        'https://images.unsplash.com/photo-1505298346881-b72b27e84530?w=400&h=500&fit=crop',
-      ],
+      productImages: [],
+    ),
+    CollectionModel(
+      id: 6,
+      title: 'Collection 6',
+      productImages: [],
+    ),
+    CollectionModel(
+      id: 7,
+      title: 'Collection 7',
+      productImages: [],
     ),
   ];
 
@@ -84,11 +71,11 @@ class _CollectionsScreenState extends State<CollectionsScreen> {
           'Collections',
           style: TextStyle(
             color: Colors.black,
-            fontSize: 22,
+            fontSize: 20,
             fontWeight: FontWeight.w600,
           ),
         ),
-        centerTitle: false,
+        centerTitle: true,
       ),
       body: ListView.builder(
         itemCount: collections.length,
