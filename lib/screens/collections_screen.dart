@@ -22,13 +22,13 @@ class _CollectionsScreenState extends State<CollectionsScreen> {
       id: 2,
       title: 'Collection 2',
       productImages: [
-        'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=300&h=300&fit=crop',
-        'https://images.unsplash.com/photo-1552374196-c4e7367bbed9?w=300&h=300&fit=crop',
-        'https://images.unsplash.com/photo-1505298346881-b72b27e84530?w=300&h=300&fit=crop',
-        'https://images.unsplash.com/photo-1598331668826-f7b4b8c5b992?w=300&h=300&fit=crop',
-        'https://images.unsplash.com/photo-1527026347158-b4c0b6a39b6f?w=300&h=300&fit=crop',
-        'https://images.unsplash.com/photo-1490195798008-24cc287684e3?w=300&h=300&fit=crop',
-      ],
+  'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab',
+  'https://images.unsplash.com/photo-1516826957135-700dedea698c',
+  'https://images.unsplash.com/photo-1520975916090-3105956dac38',
+  'https://images.unsplash.com/photo-1503342217505-b0a15ec3261c',
+  'https://images.unsplash.com/photo-1492447166138-50c3889fccb1',
+]
+,
     ),
     CollectionModel(
       id: 3,
